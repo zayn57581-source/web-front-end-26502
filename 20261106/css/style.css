@@ -22,7 +22,10 @@ body {
 }
 
 .site-header__logo {
+  width: 150px;
   height: 40px;
+  object-fit: contain;
+  display: block;
 }
 
 .site-header__nav {
@@ -136,7 +139,7 @@ body {
   display: inline-block;
   padding: 8px 24px;
   border-radius: 6px;
-  background: #d9534f;
+  background: #c8553d;
   color: #fff;
   text-decoration: none;
 }
