@@ -1,0 +1,905 @@
+
+/* =========================
+   Common Styles
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: Arial, "Noto Sans JP", sans-serif;
+  color: #333;
+  background-color: #f7f6f2;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.section {
+  padding: 55px 35px;
+  border-bottom: 1px dashed #ccc;
+}
+
+.section__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section__title {
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+/* =========================
+   Header
+========================= */
+
+.header {
+  background-color: #bdbdbd;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.header__inner {
+  max-width: 1200px;
+  min-height: 65px;
+  margin: 0 auto;
+  padding: 0 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__logo {
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.nav__list {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav__link {
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav__link:hover {
+  opacity: 0.6;
+}
+
+.nav__link--current {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.nav__link--button {
+  background-color: #888;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 25px;
+}
+
+
+/* =========================
+   Main Visual
+========================= */
+
+.hero {
+  background-color: white;
+  padding: 75px 35px;
+  border-bottom: 1px dashed #ccc;
+}
+
+.hero__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.hero__content {
+  text-align: left;
+}
+
+.hero__title {
+  font-size: 34px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.hero__text {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.button {
+  display: inline-block;
+  background-color: #888;
+  color: white;
+  padding: 9px 28px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background-color: #555;
+}
+
+.hero__image img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  background-color: #ddd;
+}
+
+
+/* =========================
+   Popular Bread Cards
+========================= */
+
+.bread {
+  background-color: white;
+}
+
+.bread__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.bread-card {
+  position: relative;
+  background-color: #eee;
+  border: 1px solid #bbb;
+  border-radius: 10px;
+  padding: 15px;
+  min-width: 0;
+}
+
+.bread-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.bread-card h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.bread-card p {
+  font-size: 14px;
+}
+
+.bread-card__price {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.bread-card--popular {
+  border: 3px solid #555;
+}
+
+.bread-card__badge {
+  position: absolute;
+  top: -12px;
+  left: -5px;
+  background-color: #666;
+  color: white;
+  padding: 2px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  z-index: 2;
+}
+
+
+/* =========================
+   Customer Voices
+========================= */
+
+.voices {
+  background-color: white;
+}
+
+.voices__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.voice-card {
+  background-color: #eee;
+  border: 1px solid #bbb;
+  border-radius: 10px;
+  padding: 15px;
+  min-height: 115px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.voice-card__text {
+  font-size: 14px;
+}
+
+.voice-card__author {
+  font-size: 12px;
+  text-align: right;
+  color: #777;
+  margin-top: 12px;
+}
+
+
+/* =========================
+   News and FAQ
+========================= */
+
+.information {
+  background-color: white;
+  padding: 35px;
+  border-bottom: 1px dashed #ccc;
+}
+
+.information__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.information__title {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+
+/* News */
+
+.news__item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #bbb;
+}
+
+.news__item time {
+  font-size: 12px;
+  color: #777;
+  min-width: 80px;
+}
+
+.news__item p {
+  font-size: 14px;
+}
+
+
+/* FAQ */
+
+.faq__list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.faq__item {
+  background-color: #ddd;
+  border: 1px solid #aaa;
+  padding: 8px 12px;
+}
+
+.faq__item summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.faq__item p {
+  padding: 12px 5px 5px;
+  font-size: 13px;
+}
+
+
+/* =========================
+   Reservation Form
+========================= */
+
+.reservation {
+  background-color: white;
+  padding: 40px 20px 30px;
+}
+
+.reservation__inner {
+  max-width: 410px;
+  margin: 0 auto;
+}
+
+.reservation .section__title {
+  margin-bottom: 15px;
+}
+
+.reservation-form {
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 3px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 8px;
+  background-color: #ddd;
+  border: 1px solid #aaa;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 65px;
+}
+
+.form-button {
+  width: 100%;
+  padding: 9px;
+  background-color: #bdbdbd;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #333;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-button:hover {
+  background-color: #999;
+  color: white;
+}
+
+
+/* =========================
+   Footer
+========================= */
+
+.footer {
+  background-color: #bdbdbd;
+  padding: 25px 35px 10px;
+}
+
+.footer__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding-bottom: 25px;
+}
+
+.footer__column h2 {
+  font-size: 18px;
+}
+
+.footer__column p {
+  font-size: 13px;
+}
+
+.footer__links li {
+  margin-bottom: 3px;
+  font-size: 14px;
+}
+
+.footer__links a:hover {
+  text-decoration: underline;
+}
+
+.footer__bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  border-top: 1px solid #999;
+  padding-top: 10px;
+  text-align: center;
+}
+
+.footer__bottom p {
+  font-size: 12px;
+}
+
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media screen and (max-width: 768px) {
+
+  .header__inner {
+    flex-direction: column;
+    padding: 12px 15px;
+    gap: 10px;
+  }
+
+  .nav__list {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav__link {
+    font-size: 13px;
+  }
+
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .hero__title {
+    font-size: 28px;
+  }
+
+  .hero__image img {
+    height: 200px;
+  }
+
+  .bread__list {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .voices__list {
+    grid-template-columns: 1fr;
+  }
+
+  .information__inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+}
+
+@media screen and (max-width: 480px) {
+
+  .section {
+    padding: 35px 18px;
+  }
+
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .hero__title {
+    font-size: 25px;
+  }
+
+  .section__title {
+    font-size: 21px;
+  }
+
+  .news__item {
+    gap: 8px;
+  }
+
+  .news__item time {
+    min-width: 75px;
+  }
+
+}
+
+/* =========================
+   ABOUT PAGE
+========================= */
+
+
+/* Page Title Band */
+
+.about-hero {
+  background-color: #d6d6d6;
+  padding: 35px;
+  min-height: 145px;
+  border-bottom: 1px dashed #ccc;
+}
+
+.about-hero__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.about-hero__title {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.about-hero__text {
+  font-size: 14px;
+  color: #666;
+}
+
+
+/* =========================
+   Price Table
+========================= */
+
+.about-price {
+  background-color: white;
+}
+
+.about-price .section__title {
+  margin-bottom: 15px;
+}
+
+.about-price__table {
+  width: 65%;
+  max-width: 550px;
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+.about-price__table td {
+  padding: 9px 8px;
+  border-bottom: 1px solid #bbb;
+  font-size: 15px;
+}
+
+.about-price__table td:last-child {
+  text-align: right;
+  font-weight: bold;
+}
+
+
+/* =========================
+   Staff Section
+========================= */
+
+.staff {
+  background-color: white;
+}
+
+.staff__list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.staff-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  background-color: #ddd;
+  border: 1px solid #aaa;
+  border-radius: 10px;
+
+  padding: 13px;
+  min-height: 100px;
+}
+
+.staff-card__circle {
+  width: 72px;
+  height: 72px;
+  min-width: 72px;
+
+  background-color: #bdbdbd;
+  border-radius: 50%;
+}
+
+.staff-card__content {
+  flex: 1;
+}
+
+.staff-card__content h3 {
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.staff-card__content p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #555;
+}
+
+
+/* =========================
+   Access Section
+========================= */
+
+.access {
+  background-color: white;
+}
+
+.access__table {
+  width: 65%;
+  max-width: 550px;
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+.access__table th,
+.access__table td {
+  padding: 9px 8px;
+  border-bottom: 1px solid #bbb;
+  font-size: 14px;
+  text-align: left;
+}
+
+.access__table th {
+  width: 22%;
+  font-weight: normal;
+  color: #666;
+}
+
+
+/* =========================
+   About Responsive Design
+========================= */
+
+@media screen and (max-width: 768px) {
+
+  .about-hero {
+    padding: 30px 20px;
+  }
+
+  .staff__list {
+    grid-template-columns: 1fr;
+  }
+
+  .about-price__table,
+  .access__table {
+    width: 100%;
+  }
+
+}
+
+@media screen and (max-width: 480px) {
+
+  .about-hero__title {
+    font-size: 23px;
+  }
+
+  .staff-card {
+    gap: 12px;
+  }
+
+  .staff-card__circle {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+  }
+
+  .about-price__table td,
+  .access__table th,
+  .access__table td {
+    font-size: 13px;
+  }
+
+}
+
+/* =========================
+   HIDAMARI BAKERY COLOURS
+========================= */
+
+:root {
+  --color-main: #8b5a2b;
+  --color-accent: #f2b544;
+  --color-background: #fff8ef;
+  --color-white: #ffffff;
+  --color-light: #f8ead8;
+  --color-border: #e5d5c2;
+  --color-text: #493523;
+}
+
+/* Common */
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+/* Header */
+
+.header {
+  background-color: var(--color-main);
+  color: white;
+}
+
+.header__logo a {
+  color: white;
+}
+
+.nav__link--current {
+  color: var(--color-accent);
+}
+
+.nav__link--button {
+  background-color: var(--color-accent);
+  color: var(--color-main);
+}
+
+/* Hero */
+
+.hero {
+  background-color: var(--color-background);
+}
+
+.hero__title {
+  color: var(--color-main);
+}
+
+.hero__text {
+  color: var(--color-text);
+}
+
+.button {
+  background-color: var(--color-main);
+  color: white;
+}
+
+.button:hover {
+  background-color: #70451f;
+}
+
+/* Bread cards */
+
+.bread,
+.voices,
+.information,
+.reservation,
+.staff,
+.access,
+.about-price {
+  background-color: var(--color-background);
+}
+
+.bread-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+}
+
+.bread-card--popular {
+  border: 3px solid var(--color-accent);
+}
+
+.bread-card__badge {
+  background-color: var(--color-accent);
+  color: var(--color-main);
+}
+
+.bread-card h3 {
+  color: var(--color-main);
+}
+
+/* Customer voices */
+
+.voice-card {
+  background-color: var(--color-light);
+  border: 1px solid var(--color-border);
+}
+
+/* News and FAQ */
+
+.news__item {
+  border-color: var(--color-border);
+}
+
+.faq__item {
+  background-color: var(--color-light);
+  border-color: var(--color-border);
+}
+
+.information__title {
+  color: var(--color-main);
+}
+
+/* Reservation form */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background-color: white;
+  border: 1px solid var(--color-border);
+}
+
+.form-button {
+  background-color: var(--color-main);
+  color: white;
+}
+
+.form-button:hover {
+  background-color: #70451f;
+}
+
+/* About page */
+
+.about-hero {
+  background-color: var(--color-light);
+}
+
+.about-hero__title {
+  color: var(--color-main);
+}
+
+.about-price__table td,
+.access__table th,
+.access__table td {
+  border-color: var(--color-border);
+}
+
+/* Staff */
+
+.staff-card {
+  background-color: var(--color-light);
+  border-color: var(--color-border);
+}
+
+.staff-card__circle {
+  background-color: var(--color-accent);
+}
+
+/* Footer */
+
+.footer {
+  background-color: var(--color-main);
+  color: white;
+}
+
+.footer__bottom {
+  border-color: rgba(255,255,255,0.4);
+}
+
+.footer__links a {
+  color: white;
+}
